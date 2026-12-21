@@ -29,10 +29,10 @@ decoded_instr dc_instr(const int *tab) {
     switch (f3) {
     case F3_ADD_SUB:
       switch (f7) {
-      case F7_ADD:
+      case F7_BASE:
         d.op = OP_R;
         d.r.fn3 = F3_ADD_SUB;
-        d.r.fn7 = F7_ADD;
+        d.r.fn7 = F7_BASE;
         d.r.rd = (binary >> 7) & 0x1f;
         d.r.rs1 = (binary >> 15) & 0x1f;
         d.r.rs2 = (binary >> 20) & 0x1f;
@@ -70,7 +70,7 @@ const char *instr_to_str(decoded_instr instr) {
 
   switch (instr.op) {
   case OP_R:
-    if (instr.r.fn3 == F3_ADD_SUB && instr.r.fn7 == F7_ADD) {
+    if (instr.r.fn3 == F3_ADD_SUB && instr.r.fn7 == F7_BASE) {
       snprintf(buf, sizeof buf, "add x%d, x%d, x%d", instr.r.rd, instr.r.rs1,
                instr.r.rs2);
     } else {
