@@ -69,17 +69,18 @@ typedef struct {
       int rd, rs1, rs2;
     } r;
     struct {
-      uint8_t fn3;
+      funct3_e fn3;
+      funct7_e fn7; // for SLLI, SRLI, SRAI
       int rd, rs1;
       int32_t imm;
     } i;
     struct {
-      uint8_t fn3;
+      funct3_e fn3;
       int rs1, rs2;
       int32_t imm;
     } s;
     struct {
-      uint8_t fn3;
+      funct3_e fn3;
       int rs1, rs2;
       int32_t imm;
     } b;

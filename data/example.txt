@@ -1,0 +1,25 @@
+003100B3 add x1, x2, x3
+40628233 sub x4, x5, x6
+009453B3 srl x7, x8, x9
+40C5D533 sra x10, x11, x12
+00F776B3 and x13, x14, x15
+02A00093 addi x1, x0, 42
+FF008113 addi x2, x1, -16
+00411193 slli x3, x2, 4
+0021D213 srli x4, x3, 2
+40325293 srai x5, x4, 3
+00812303 lw x6, 8(x2)
+FFC14383 lbu x7, -4(x2)
+00612623 sw x6, 12(x2)
+FE710C23 sb x7, -8(x2)
+00208863 beq x1, x2, 16
+FE419AE3 bne x3, x4, -12
+123452B7 lui x5, 0x12345000
+00010317 auipc x6, 0x10000
+020000EF jal x1, 32
+FE9FF06F jal x0, -24
+00008067 jalr x0, 0(x1)
+0000000F fence
+00000073 ecall
+00100073 ebreak
+FFFFFFFF unknown
