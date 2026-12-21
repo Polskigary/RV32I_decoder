@@ -37,13 +37,9 @@ make clean
 
 ```text
 00B50533 add x10, x10, x11
-
 003100B3 add x1, x2, x3
-
 007302B3 add x5, x6, x7
-
 403100B3 sub x1, x2, x3
-
 00100093 addi x1, x0, 1
 ```
 
@@ -56,5 +52,3 @@ printf '\x33\x05\xb5\x00\xb3\x00\x31\x00\xb3\x02\x73\x00\xb3\x00\x31\x40\x93\x00
 make
 ./program example.bin example.txt
 cat example.txt
-```
-```
